@@ -23,13 +23,13 @@ export const AGENT_NAME = 'Atlas';
  * 'Mf22soLh1NuZYFgBK8iSs'. EMPTY until the user registers the agent.
  * Step 3 (Verify the agent) stays "not configured" until this is set.
  */
-export const AGENT_BADGE: string = '';
+export const AGENT_BADGE: string = 'JyP9UGKJxvTUch4KtQtDo';
 
 /** Token address returned alongside the badge at registration. Empty until registered. */
-export const AGENT_TOKEN: string = '';
+export const AGENT_TOKEN: string = 'JyP9UGKJxvTUch4KtQtDo';
 
 /** Concordium testnet account that owns the agent (Base58). Empty until registered. */
-export const AGENT_OWNER_ACCOUNT: string = '';
+export const AGENT_OWNER_ACCOUNT: string = '3Y6ujMJBsFnGCSTAQ774PFV1Pw9Am1v9PGv79VgtmKx1uzs4St';
 
 /** Concordium testnet genesis block hash — verified live from the testnet
  * node on 28 Nov 2026. Used to build `ccd:` URIs in the Agent Card. */
