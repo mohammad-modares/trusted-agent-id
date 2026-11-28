@@ -5,4 +5,14 @@ import { defineConfig } from 'vite';
 export default defineConfig({
   base: '/trusted-agent-id/',
   plugins: [react()],
+  build: {
+    rollupOptions: {
+      input: {
+        main: 'index.html',
+        // One-shot helper page that pins the new Agent Card hash on-chain
+        // via the owner's Browser Wallet signature.
+        pin: 'pin-hash.html',
+      },
+    },
+  },
 });
